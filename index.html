@@ -3,6 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="CV of Crisan Andrei, full-stack developer working with Java, Spring Boot and React.">
   <title>Crisan Andrei | CV</title>
   <link rel="stylesheet" href="style.css">
 </head>
@@ -10,11 +11,14 @@
   <header id="home">
     <p class="subtitle">Personal CV</p>
     <h1>Crisan Andrei</h1>
-    <p>I enjoy coding.</p>
+    <p>Full-stack developer &middot; Java, Spring Boot, React</p>
     <nav aria-label="CV sections">
       <ul>
-        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#experience">Experience</a></li>
         <li><a href="#skills">Skills</a></li>
+        <li><a href="#certifications">Certifications</a></li>
+        <li><a href="#education">Education</a></li>
         <li><a href="#projects">Projects</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
@@ -22,24 +26,88 @@
   </header>
 
   <main>
+    <section id="about">
+      <h2>About</h2>
+      <p>Full-stack developer at Evozon, building software professionally since 2019. I work mainly on Java and Spring Boot backends and on React and TypeScript front ends, most recently on a payments and digital services platform that serves mobile, POS, kiosk and backoffice clients.</p>
+    </section>
+
+    <section id="experience">
+      <h2>Experience</h2>
+
+      <article>
+        <h3>Developer, payments and digital services platform</h3>
+        <p class="meta">Evozon &middot; February 2021 &ndash; Present</p>
+        <p>A payments and digital services distribution platform operated by a licensed Romanian payment institution. Consumers and business partners use it to pay utility bills and buy prepaid phone credit, gaming and streaming vouchers, lottery tickets, road vignettes, and car and travel insurance. One shared backend serves a consumer mobile app, partner mobile and POS apps, a web terminal, self-service kiosks and an administration backoffice, and integrates with numerous third-party suppliers and an online card payment processor.</p>
+        <p>Full-stack developer on the Java backend and the React administration backoffice.</p>
+        <ul>
+          <li>Designed and implemented REST APIs in a multi-module Spring Boot backend that serves mobile, POS, kiosk and backoffice clients.</li>
+          <li>Integrated third-party supplier and payment services over REST and SOAP, including transaction processing and server-side amount validation.</li>
+          <li>Built administration features in a React and TypeScript backoffice, as part of migrating functionality from a legacy server-rendered application.</li>
+          <li>Designed database changes on MySQL with versioned Flyway migrations, and used Redis for caching and sessions.</li>
+          <li>Wrote unit and integration tests with JUnit 5, Mockito and WireMock.</li>
+          <li>Took part in code reviews, releases and production support, with services built as Docker images through GitLab CI/CD and deployed on AWS.</li>
+        </ul>
+        <p class="meta">Java, Spring Boot, Spring Security, Spring Data JPA, Hibernate, MySQL, Redis, Flyway, React, TypeScript, Tailwind CSS, Material UI, Docker, GitLab CI/CD, AWS</p>
+      </article>
+
+      <article>
+        <h3>Developer, WasteLevel</h3>
+        <p class="meta">Evozon Systems &middot; August 2019 &ndash; February 2021</p>
+        <p>A Spring Boot application that monitors the fill level of waste bins across a city, helping waste collection companies plan their routes. The scope later grew to include pickup processing and billing.</p>
+        <ul>
+          <li>Pickup processing and invoice generation.</li>
+          <li>Authentication and multitenancy.</li>
+          <li>Deployment and bug fixing.</li>
+        </ul>
+        <p class="meta">Java, Spring, Hibernate, PostgreSQL</p>
+      </article>
+    </section>
+
     <section id="skills">
       <h2>Skills</h2>
-      <ul>
-        <li>Java</li>
-        <li>SQL</li>
-        <li>Spring</li>
-      </ul>
+      <dl>
+        <dt>Programming languages</dt>
+        <dd>Java, JavaScript, TypeScript, SQL</dd>
+        <dt>Backend</dt>
+        <dd>Java Core, Spring, Spring Boot, Spring Security, Spring Data JPA, Spring Integration, Hibernate, JWT, Quartz, Maven</dd>
+        <dt>Databases</dt>
+        <dd>MySQL, PostgreSQL, Redis, Flyway</dd>
+        <dt>Web</dt>
+        <dd>HTML, CSS, React, React Router, Tailwind CSS, Material UI, Vite, jQuery</dd>
+        <dt>Cloud and DevOps</dt>
+        <dd>AWS (S3, ECR, Secrets Manager, SQS/SNS), Docker, GitLab CI/CD, Tomcat</dd>
+        <dt>Testing</dt>
+        <dd>JUnit 5, Mockito, WireMock, Postman</dd>
+        <dt>Messaging and integration</dt>
+        <dd>REST, SOAP web services, RabbitMQ, SFTP/FTP</dd>
+        <dt>API and documentation</dt>
+        <dd>Swagger, OpenAPI</dd>
+        <dt>Tools</dt>
+        <dd>Git, GitLab, Jira, Confluence, IntelliJ IDEA, VS Code, Claude Code, GitHub Copilot</dd>
+        <dt>Operating systems</dt>
+        <dd>macOS, Windows, Linux</dd>
+      </dl>
       <h3>Languages</h3>
       <ul>
-        <li>English</li>
+        <li>English (advanced)</li>
         <li>Romanian</li>
       </ul>
     </section>
 
+    <section id="certifications">
+      <h2>Certifications</h2>
+      <h3><a href="https://learn.microsoft.com/api/credentials/share/en-us/CrisanAndrei-6807/E494DBF2188E6FB3?sharingId=E99D3F65DFB1BB38">GitHub Copilot Certification (GH-300)</a></h3>
+      <p>AI-assisted software development with GitHub Copilot: prompt engineering, code generation, testing and responsible AI practices.</p>
+    </section>
+
+    <section id="education">
+      <h2>Education</h2>
+      <h3>Bachelor's degree, Computer Science</h3>
+      <p class="meta">Technical University of Cluj-Napoca &middot; 2020</p>
+    </section>
+
     <section id="projects">
       <h2>Projects</h2>
-      <h3>B2B and B2C Invoice Payment App</h3>
-      <p>An application for paying invoices in business-to-business and business-to-consumer transactions.</p>
       <h3>Personal CV website</h3>
       <p>A single-page CV built with HTML and CSS.</p>
     </section>

@@ -66,8 +66,57 @@ section h3 {
   font-size: 1rem;
 }
 
-.placeholder {
+.meta {
   color: #4a5d75;
+  font-size: 0.9375rem;
+}
+
+section a {
+  color: #1d4f8c;
+  text-underline-offset: 0.2em;
+}
+
+section ul {
+  margin: 0.5rem 0;
+  padding-left: 1.25rem;
+}
+
+section p + p {
+  margin-top: 0.5rem;
+}
+
+section dl + h3 {
+  margin-top: 1rem;
+}
+
+article + article {
+  margin-top: 1.75rem;
+}
+
+dl {
+  display: grid;
+  grid-template-columns: minmax(9rem, 13rem) 1fr;
+  gap: 0.5rem 1.25rem;
+  margin: 0;
+}
+
+dt {
+  font-weight: 600;
+}
+
+dd {
+  margin: 0;
+}
+
+@media (max-width: 34rem) {
+  dl {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+
+  dd {
+    margin-bottom: 0.625rem;
+  }
 }
 
 @media print {
@@ -79,8 +128,23 @@ section h3 {
   }
 
   .subtitle,
-  .placeholder {
+  .meta {
     color: #333;
+  }
+
+  section a {
+    color: inherit;
+  }
+
+  article,
+  section h2,
+  section h3 {
+    break-inside: avoid;
+    break-after: avoid;
+  }
+
+  article {
+    break-after: auto;
   }
 
   nav {
